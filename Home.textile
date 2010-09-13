@@ -33,7 +33,7 @@ h2. Bugs
 
 h2. Licensa
 
-Esta gem é licenciada pel licensa BSD
+Esta gem é licenciada pela licensa BSD
 
 h2. Gostou?
 
