@@ -31,7 +31,7 @@ h2. Bugs
 
 * "http://github.com/kivanio/brcobranca/issues":http://github.com/kivanio/brcobranca/issues
 
-h2. Licensa
+h2. Licença
 
 Esta gem é licenciada pela licensa BSD
 
