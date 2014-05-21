@@ -8,7 +8,7 @@ h2. Instalando
 
 h2. Documentação
 
-* "http://brcobranca.rubyforge.org/rdoc":http://brcobranca.rubyforge.org/rdoc
+* "http://rubydoc.info/github/kivanio/brcobranca":http://rubydoc.info/github/kivanio/brcobranca
 
 h2. Exemplo
 
@@ -43,4 +43,4 @@ h2. Contato
 
 De brasileiro para brasileiros.
 
-Copyleft 2009 Kivanio Barbosa, kivanio@gmail.com
+Copyleft 2009-2014 Kivanio Barbosa, kivanio@gmail.com
