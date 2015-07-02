@@ -30,7 +30,7 @@ Fontes
 
 ```ruby
 cd brcobranca
-gem build brcobranca.gemspec
+rake install
 ```
 
 Bugs
