@@ -6,7 +6,7 @@ Gerador de bloquetos de cobrança para bancos brasileiros.
 Instalando
 ----------
 
-```
+```ruby
 gem install brcobranca
 ```
 
@@ -28,7 +28,7 @@ Fontes
 
 ### Se preferir compilar direto do fonte
 
-```
+```ruby
 cd brcobranca
 gem build brcobranca.gemspec
 ```
