@@ -1,7 +1,7 @@
 brcobranca
 ==========
 
-Gerador de boluetos de cobrança para bancos brasileiros.
+Gerador de boletos de cobrança para bancos brasileiros.
 
 Instalando
 ----------
